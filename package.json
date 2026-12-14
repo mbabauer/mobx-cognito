@@ -58,7 +58,7 @@
     "prettier": "^1.19.1",
     "randomstring": "^1.1.5",
     "sinon": "^7.5.0",
-    "uuid": "^3.3.3"
+    "uuid": "^14.0.0"
   },
   "ava": {
     "files": [
